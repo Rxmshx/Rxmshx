@@ -39,7 +39,7 @@ open_to   : AI/ML & Data Science internships — available immediately
 
 ### 🎯 Current Focus
 
-- 🔭 Recently completed: **an internship at Elchai Group (Jul – Dec 2026): agentic AI research and benchmarking open-source LLMs**
+- 🔭 Recently: **built AI products at Elchai Group (Jul – Dec 2026): an AI hiring platform, a voice assistant with RAG, and agent tooling**
 - 🌱 Learning: **Agentic AI orchestration & production-grade RAG systems**
 - 👯 Looking to collaborate on: **AI/ML projects that actually ship, not just notebooks**
 - 💬 Ask me about: **computer vision pipelines, NLP, or turning a messy dataset into a working model**
@@ -175,7 +175,7 @@ open_to   : AI/ML & Data Science internships — available immediately
 
 | &nbsp; | Project | What it does | Stack |
 |:---:|:---|:---|:---|
-| 🤖 | **[Elchai × Kimi K2.6 Assessment](https://github.com/Rxmshx/Kimi_Report)** | AI research assessment for an Elchai Group internship — benchmarked Moonshot AI's open-source Kimi K2.6 against Claude/GPT/Gemini and shipped an interactive proof-of-concept site with a phased adoption plan · [live demo](https://v0-kimi-report.vercel.app/) | `Python` `LLM Eval` |
+| 🤖 | **[Elchai × Kimi K2.6 Assessment](https://github.com/Rxmshx/Kimi_Report)** | AI research assessment for Elchai Group — benchmarked Moonshot AI's open-source Kimi K2.6 against Claude/GPT/Gemini and shipped an interactive proof-of-concept site with a phased adoption plan · [live demo](https://v0-kimi-report.vercel.app/) | `Python` `LLM Eval` |
 | 🕵️ | **[Skill Gap Radar](https://github.com/Rxmshx/Skill_Radar)** | AI platform that verifies resumes against real GitHub activity — BERT-based NER, semantic skill matching, a from-scratch BiLSTM proficiency classifier (99.68% val accuracy), and an LLM-generated learning roadmap | `Flask` `BERT` `FAISS` |
 | 🛒 | **[Retail Behavior Analytics](https://github.com/Rxmshx/Retail_Analysis)** | Real-time computer vision pipeline — YOLO11 product detection, StrongSORT shopper tracking, MediaPipe hand-interaction detection, InsightFace demographics, feeding a live Streamlit dashboard | `YOLO11` `StrongSORT` `Streamlit` |
 | 📰 | **[NewsLens](https://github.com/Rxmshx/NewsLens)** | NLP pipeline classifying news articles by category + sentiment using ML/DL models | `Python` `NLP` |
@@ -194,7 +194,7 @@ open_to   : AI/ML & Data Science internships — available immediately
 
 | Role | Organisation | Period |
 |:---|:---|:---|
-| **Intern** | Elchai Group | Jul 2026 – Dec 2026 |
+| **AI & Full-Stack Engineer** | Elchai Group | Jul 2026 – Dec 2026 |
 | **Executive Secretary & Deputy Tech Manager** | Microsoft Student Club, VIT | 2024 – Present |
 | **Club Manager, AIML/Data Analytics Wing** | Google Developer Group (GDG), VIT | 2024 – Present |
 | **Web Development Coordinator** | Computer Society of India, VIT | 2023 – 2024 |
@@ -206,6 +206,13 @@ open_to   : AI/ML & Data Science internships — available immediately
 - Built and maintained web properties for CSI as Web Development Coordinator
 
 ### 🏢 Work at Elchai Group
+
+- **AI hiring platform, end to end:** CV screening that quotes its evidence, AI voice interviews, interview scheduling synced with Google Calendar, and automated candidate emails that HR approves first
+- **Ask-your-data assistant:** answers management questions from the company's own HR records, with a choice of LLM and reasoning effort
+- **Voice assistant backend:** real-time speech-to-text, RAG retrieval over Postgres + pgvector, latency and cost fixes, masking of spoken emails and numbers, and a migration from Claude to GPT-5
+- **Agent platform:** agents that draft job descriptions, an MCP server, typed API contracts and background workers that survive database blips
+- **TypeScript frontends:** the HR workspace (Today, Roles, Interviews, Emails, Settings) and a chat panel with sources, memory and voice modes
+- **Web & delivery:** a multilingual marketing site (English, Arabic, Italian) on Vercel, and automatic deploys behind an approval, with rollback
 
 <div align="center">
 
