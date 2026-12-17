@@ -194,6 +194,7 @@ open_to   : AI/ML & Data Science internships — available immediately
 
 | Role | Organisation | Period |
 |:---|:---|:---|
+| **Intern** | Elchai Group | Jul 2026 – Dec 2026 |
 | **Executive Secretary & Deputy Tech Manager** | Microsoft Student Club, VIT | 2024 – Present |
 | **Club Manager, AIML/Data Analytics Wing** | Google Developer Group (GDG), VIT | 2024 – Present |
 | **Web Development Coordinator** | Computer Society of India, VIT | 2023 – 2024 |
@@ -203,6 +204,20 @@ open_to   : AI/ML & Data Science internships — available immediately
 - Ran technical sessions and workshops for the Microsoft Student Club's AI/ML track
 - Led the AIML/Data Analytics wing's project pipeline at GDG, mentoring peers through applied ML builds
 - Built and maintained web properties for CSI as Web Development Coordinator
+
+### 🏢 Work at Elchai Group
+
+<div align="center">
+
+<img src="assets/elchai-contributions.svg" alt="1,778 contributions to private Elchai Group repositories, Jul–Dec 2026" width="560"/>
+
+| Pull requests | Merged | Commits | Lines added | Repositories |
+|:---:|:---:|:---:|:---:|:---:|
+| **471** | **395** | **1,328** | **565k+** | **13 private** |
+
+<sub>Snapshot of my work in Elchai Group's private repositories (Python · TypeScript), Jul – Dec 2026.</sub>
+
+</div>
 
 <br/>
 
