@@ -39,7 +39,7 @@ open_to   : AI/ML & Data Science internships — available immediately
 
 ### 🎯 Current Focus
 
-- 🔭 Working on: **an agentic AI research for an Elchai Group internship (benchmarking open-source LLMs)**
+- 🔭 Recently completed: **an internship at Elchai Group (Jul – Dec 2026): agentic AI research and benchmarking open-source LLMs**
 - 🌱 Learning: **Agentic AI orchestration & production-grade RAG systems**
 - 👯 Looking to collaborate on: **AI/ML projects that actually ship, not just notebooks**
 - 💬 Ask me about: **computer vision pipelines, NLP, or turning a messy dataset into a working model**
